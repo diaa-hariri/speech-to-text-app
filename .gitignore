@@ -1,0 +1,4 @@
+# Workspace-level ignores; project-specific .gitignores live in frontend/ and backend/
+.DS_Store
+.idea/
+.vscode/
